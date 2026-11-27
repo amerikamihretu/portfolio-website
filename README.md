@@ -1,97 +1,35 @@
-# 🌐 Personal Portfolio Website
+# Amerika Mihretu - Portfolio
 
-Welcome to my personal portfolio website! This project showcases my skills, projects, and journey as an aspiring AI-Powered Full-Stack Developer. It serves as a central place where visitors, recruiters, and collaborators can learn about me and explore my work.
+Personal portfolio for **Amerika Mihretu**, an AI-powered full-stack developer building web applications and working toward a long-term goal of becoming an AI engineer.
 
----
+## Live site
 
-## 🚀 Live Demo
+[amerikamihretu.github.io/portfolio-website](https://amerikamihretu.github.io/portfolio-website/)
 
-🔗https://amerikamihretu.github.io/portfolio-website/
+## Featured work
 
----
+- **[AI-Powered Task Manager](https://github.com/amerikamihretu/my_task_manager):** Full-stack task management app with Gemini-powered planning, authentication, and deployed React frontend.
+- **[Habesha Restaurant Management System](https://github.com/amerikamihretu/RestaurantManagementSystem):** MERN platform with real-time ordering and staff workflows using Socket.IO.
+- **[Restaurant Reservation System](https://github.com/amerikamihretu/MERN_STACK_RESTAURANT_RESERVATION-main):** MERN reservation app with a deployed service.
+- **[Telecom Customer Churn Prediction](https://github.com/amerikamihretu/telecom-churn-prediction):** Python and scikit-learn project exploring classification and model evaluation.
 
-## 📌 About the Project
+## Skills highlighted
 
-This portfolio was built to present my technical skills, highlight my software development projects, and provide an easy way for employers and fellow developers to learn more about me.
+React, JavaScript, Node.js, Express, MongoDB, REST APIs, JWT authentication, Socket.IO, Gemini API, Python, pandas, scikit-learn, Git, and GitHub.
 
-The website follows a clean, responsive design and is optimized for desktop and mobile devices.
+## Built with
 
----
+- HTML5
+- CSS3
+- JavaScript
 
-## ✨ Features
-
-* Responsive modern design
-* Hero section with professional introduction
-* About Me section
-* Technical Skills section
-* Featured Projects showcase
-* Resume download link
-* Smooth scrolling navigation
-* Light/Dark mode toggle
-
----
-
-## 🛠️ Built With
-
-* HTML5
-* CSS3
-* JavaScript (ES6)
-
----
-
-## 📂 Project Structure
+## Project structure
 
 ```text
 portfolio-website/
-│
 ├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
+├── css/style.css
+├── js/script.js
 ├── images/
-├── resume/
-├── screenshots/
-│   └── portfolio-homepage.png
-└── README.md
+└── resume.pdf
 ```
-
----
-
-## 💼 Featured Projects
-
-### 📝 To-Do App
-
-A task management application that helps users organize daily activities and keep track of completed tasks.
-
-### 🌤️ Weather Dashboard
-
-A weather application that displays real-time weather information for any city using the OpenWeather API.
-
-### 🧮 Calculator App
-
-A responsive calculator capable of performing basic arithmetic operations through an intuitive user interface.
-
----
-
-## 🎯 Purpose
-
-The purpose of this portfolio is to demonstrate my web development skills while documenting my learning journey toward becoming an AI-Powered Full-Stack Developer.
-
----
-
-## 📸 Screenshot
-
-
-![Portfolio Homepage](screenshots/portfolio-homepage.png)
-```
-
----
-
-## 🌱 Future Improvements
-
-* Add more full-stack and AI-powered projects
-* Improve animations and overall user experience
-* Integrate a backend-powered contact form
-* Enhance accessibility and website performance
-* Continue refining the design as my skills grow
