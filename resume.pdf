@@ -1,967 +1,219 @@
-%PDF-1.3
-%âãÏÓ
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/PageMode /UseNone
-/Pages 2 0 R
-/Type /Catalog
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
 <<
-/Count 1
-/Kids [ 3 0 R ]
-/Type /Pages
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R ]
-/Contents 22 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Parent 2 0 R
-/Resources <<
-/Font 23 0 R
-/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (mailto\072mihretuamerika\100gmail\056com)
->>
-/Border [ 0 0 0 ]
-/Rect [ 221.7088 755.4233 316.4124 764.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (mailto:mihretuamerika@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 221.7088 755.4233 316.4124 764.5433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057amerikamihretu)
->>
-/Border [ 0 0 0 ]
-/Rect [ 42.85039 745.4233 162.3756 754.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/amerikamihretu)
+>> /Border [ 0 0 0 ] /Rect [ 42.85039 745.4233 162.3756 754.5433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057www\056linkedin\056com\057in\057amerika\055mihretu\057)
->>
-/Border [ 0 0 0 ]
-/Rect [ 168.5772 745.4233 308.7972 754.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/amerika-mihretu/)
+>> /Border [ 0 0 0 ] /Rect [ 168.5772 745.4233 308.7972 754.5433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057amerikamihretu\056github\056io\057portfolio\055website\057)
->>
-/Border [ 0 0 0 ]
-/Rect [ 314.9988 745.4233 342.8756 754.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://amerikamihretu.github.io/portfolio-website/)
+>> /Border [ 0 0 0 ] /Rect [ 314.9988 745.4233 342.8756 754.5433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057amerikamihretu\057my\137task\137manager)
->>
-/Border [ 0 0 0 ]
-/Rect [ 143.8436 599.8033 167.806 609.0433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/amerikamihretu/my_task_manager)
+>> /Border [ 0 0 0 ] /Rect [ 143.8436 599.8033 167.806 609.0433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057my\055task\055manager\055beige\056vercel\056app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 174.0892 599.8033 203.1952 609.0433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://my-task-manager-beige.vercel.app)
+>> /Border [ 0 0 0 ] /Rect [ 174.0892 599.8033 203.1952 609.0433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057amerikamihretu\057RestaurantManagementSystem)
->>
-/Border [ 0 0 0 ]
-/Rect [ 77.08459 553.8033 101.047 563.0433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/amerikamihretu/RestaurantManagementSystem)
+>> /Border [ 0 0 0 ] /Rect [ 77.08459 553.8033 101.047 563.0433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057restaurant\055management\055system\055gamma\055one\056vercel\056app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 107.3302 553.8033 136.4362 563.0433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://restaurant-management-system-gamma-one.vercel.app)
+>> /Border [ 0 0 0 ] /Rect [ 107.3302 553.8033 136.4362 563.0433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057amerikamihretu\057react\055notes\055app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 285.9471 517.3033 309.9095 526.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/amerikamihretu/react-notes-app)
+>> /Border [ 0 0 0 ] /Rect [ 285.9471 517.3033 309.9095 526.5433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057react\055notes\055app\055amerika\056netlify\056app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 316.1927 517.3033 345.2987 526.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://react-notes-app-amerika.netlify.app)
+>> /Border [ 0 0 0 ] /Rect [ 316.1927 517.3033 345.2987 526.5433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 14 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057amerikamihretu\057movie\055search\055react)
->>
-/Border [ 0 0 0 ]
-/Rect [ 272.2488 480.8033 296.2112 490.0433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/amerikamihretu/movie-search-react)
+>> /Border [ 0 0 0 ] /Rect [ 272.2488 480.8033 296.2112 490.0433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 15 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057movie\055search\055react\055amerika\056netlify\056app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 302.4944 480.8033 331.6004 490.0433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://movie-search-react-amerika.netlify.app)
+>> /Border [ 0 0 0 ] /Rect [ 302.4944 480.8033 331.6004 490.0433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 16 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057amerikamihretu\057weatherdashboard\055app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 268.8146 444.3033 292.777 453.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/amerikamihretu/weatherdashboard-app)
+>> /Border [ 0 0 0 ] /Rect [ 268.8146 444.3033 292.777 453.5433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 17 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057weatherdashboard\055app\055amerika\056netlify\056app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 299.0602 444.3033 328.1662 453.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://weatherdashboard-app-amerika.netlify.app)
+>> /Border [ 0 0 0 ] /Rect [ 299.0602 444.3033 328.1662 453.5433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 18 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057amerikamihretu\057todo\055app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 194.3248 407.8033 218.2872 417.0433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/amerikamihretu/todo-app)
+>> /Border [ 0 0 0 ] /Rect [ 194.3248 407.8033 218.2872 417.0433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 19 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057todo\055app\055amerika\056netlify\056app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 224.5704 407.8033 253.6764 417.0433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://todo-app-amerika.netlify.app)
+>> /Border [ 0 0 0 ] /Rect [ 224.5704 407.8033 253.6764 417.0433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 20 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057amerikamihretu\057calculator\055app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 289.3428 371.3033 313.3052 380.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/amerikamihretu/calculator-app)
+>> /Border [ 0 0 0 ] /Rect [ 289.3428 371.3033 313.3052 380.5433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 21 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057calculator\055app\055amerika\056netlify\056app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 319.5884 371.3033 348.6944 380.5433 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://calculator-app-amerika.netlify.app)
+>> /Border [ 0 0 0 ] /Rect [ 319.5884 371.3033 348.6944 380.5433 ] /Subtype /Link /Type /Annot
 >>
 endobj
 22 0 obj
-[ 29 0 R 30 0 R ]
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 
+  14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R ] /Contents 26 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 25 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 23 0 obj
 <<
-/F1 24 0 R
-/F1-0 27 0 R
-/F2 25 0 R
-/F2-0 28 0 R
+/PageMode /UseNone /Pages 25 0 R /Type /Catalog
 >>
 endobj
 24 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/Author (Amerika Mihretu) /CreationDate (D:20261127183246+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261127183246+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Amerika Mihretu - Resume) /Trapped /False
 >>
 endobj
 25 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/Count 1 /Kids [ 22 0 R ] /Type /Pages
 >>
 endobj
 26 0 obj
 <<
-/Author (Amerika Mihretu)
-/CreationDate (D\07220261127183246\05300\04700\047)
-/Creator (\050unspecified\051)
-/Keywords ()
-/ModDate (D\07220261127183246\05300\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (\050unspecified\051)
-/Title (Amerika Mihretu \055 Resume)
-/Trapped /False
->>
-endobj
-27 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
-28 0 obj
-<<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
->>
-endobj
-29 0 obj
-<<
-/Length 7850
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2575
 >>
 stream
-q
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-.086275 .466667 .784314 RG
-1.2 w
-n 36.85039 822.0472 m 558.4252 822.0472 l S
-Q
-q
-1 0 0 1 42.85039 783.5433 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 2 Tm /F2 22 Tf 24 TL (AMERIKA MIHRETU) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 769.5433 cm
-q
-.086275 .466667 .784314 rg
-BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (AI-POWERED FULL-STACK DEVELOPER | INFORMATION SYSTEMS STUDENT) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 754.5433 cm
-q
-BT 1 0 0 1 0 2.4 Tm 10 TL /F1 7.6 Tf .321569 .384314 .454902 rg (Addis Ababa, Ethiopia | Phone: 0979201528 | Email: ) Tj .086275 .466667 .784314 rg (mihretuamerika@gmail.com) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 744.5433 cm
-q
-BT 1 0 0 1 0 2.4 Tm 10 TL /F1 7.6 Tf .086275 .466667 .784314 rg (GitHub: github.com/amerikamihretu) Tj .321569 .384314 .454902 rg ( | ) Tj .086275 .466667 .784314 rg (LinkedIn: linkedin.com/in/amerika-mihretu) Tj .321569 .384314 .454902 rg ( | ) Tj .086275 .466667 .784314 rg (Portfolio) Tj T* ET
-Q
-Q
-q
-1 0 0 1 42.85039 739.5433 cm
-Q
-q
-1 0 0 1 42.85039 722.5433 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 10.4 Tf 12 TL (PROFILE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 41.10236 662.5433 cm
-q
-.933333 .960784 .984314 rg
-n 0 56 513.0709 -56 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 8 6 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 35.6 Tm /F1 8.4 Tf 11 TL (Information Systems student at Addis Ababa University building full-stack web applications and integrating AI capabilities into useful) Tj T* (products. Project experience includes React and Node.js applications, REST APIs, authentication, MongoDB, real-time features, and) Tj T* (a Gemini-powered task planner. Current focus: AI-powered full-stack development; long-term goal: become an AI engineer creating) Tj T* (practical AI-enabled products.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.839216 .878431 .917647 RG
-.5 w
-n 0 56 m 513.0709 56 l S
-n 0 0 m 513.0709 0 l S
-n 0 0 m 0 56 l S
-n 513.0709 0 m 513.0709 56 l S
-Q
-Q
-Q
-q
-1 0 0 1 42.85039 657.5433 cm
-Q
-q
-1 0 0 1 42.85039 271.1433 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 374.4 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 10.4 Tf 12 TL (PROJECTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 354.4 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.4 Tf 10 TL (AI-Powered Task Manager) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 328.4 cm
-q
-BT 1 0 0 1 0 11.3 Tm 9.5 TL /F1 7.7 Tf .207843 .278431 .352941 rg (Full-stack task app with secure JWT authentication and a Gemini-powered AI planner. React,) Tj T* (Node.js, Express, MongoDB. ) Tj .086275 .466667 .784314 rg (GitHub) Tj .207843 .278431 .352941 rg ( | ) Tj .086275 .466667 .784314 rg (Live app) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 308.4 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.4 Tf 10 TL (Habesha Restaurant Management System) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 282.4 cm
-q
-BT 1 0 0 1 0 11.3 Tm 9.5 TL /F1 7.7 Tf .207843 .278431 .352941 rg (MERN ordering and staff platform with live order tracking, Socket.IO updates, billing, and) Tj T* (analytics. ) Tj .086275 .466667 .784314 rg (GitHub) Tj .207843 .278431 .352941 rg ( | ) Tj .086275 .466667 .784314 rg (Live app) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 262.4 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.4 Tf 10 TL (React Notes App) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 245.9 cm
-q
-BT 1 0 0 1 0 1.8 Tm 9.5 TL /F1 7.7 Tf .207843 .278431 .352941 rg (Create, edit, search, and save notes with local storage and dark mode. ) Tj .086275 .466667 .784314 rg (GitHub) Tj .207843 .278431 .352941 rg ( | ) Tj .086275 .466667 .784314 rg (Live app) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 225.9 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.4 Tf 10 TL (Movie Search App) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 209.4 cm
-q
-BT 1 0 0 1 0 1.8 Tm 9.5 TL /F1 7.7 Tf .207843 .278431 .352941 rg (React app using the OMDb API for movie search and detail pages. ) Tj .086275 .466667 .784314 rg (GitHub) Tj .207843 .278431 .352941 rg ( | ) Tj .086275 .466667 .784314 rg (Live app) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 189.4 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.4 Tf 10 TL (Weather Dashboard) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 172.9 cm
-q
-BT 1 0 0 1 0 1.8 Tm 9.5 TL /F1 7.7 Tf .207843 .278431 .352941 rg (Responsive city weather search using the OpenWeatherMap API. ) Tj .086275 .466667 .784314 rg (GitHub) Tj .207843 .278431 .352941 rg ( | ) Tj .086275 .466667 .784314 rg (Live app) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 152.9 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.4 Tf 10 TL (Todo App) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 136.4 cm
-q
-BT 1 0 0 1 0 1.8 Tm 9.5 TL /F1 7.7 Tf .207843 .278431 .352941 rg (Task CRUD app with browser local storage. ) Tj .086275 .466667 .784314 rg (GitHub) Tj .207843 .278431 .352941 rg ( | ) Tj .086275 .466667 .784314 rg (Live app) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 116.4 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 8.4 Tf 10 TL (Calculator App) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 99.9 cm
-q
-BT 1 0 0 1 0 1.8 Tm 9.5 TL /F1 7.7 Tf .207843 .278431 .352941 rg (Responsive HTML, CSS, and JavaScript calculator with keyboard input. ) Tj .086275 .466667 .784314 rg (GitHub) Tj .207843 .278431 .352941 rg ( | ) Tj .086275 .466667 .784314 rg (Live app) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 78.9 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 10.4 Tf 12 TL (EDUCATION) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 26.9 cm
-q
-BT 1 0 0 1 0 33.9 Tm 10.5 TL /F2 8.1 Tf .14902 .211765 .282353 rg (Addis Ababa University) Tj /F1 8.1 Tf  T* (Bachelor of Science in Information Systems) Tj  T* /F2 8.1 Tf (Relevant coursework:) Tj /F1 8.1 Tf ( Object-Oriented Programming, Data Structures & Algorithms,) Tj T* (Database Systems, Information Retrieval Systems, Foundations of Information Systems.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 374.4 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 10.4 Tf 12 TL (TECHNICAL SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 333.8 cm
-q
-BT 1 0 0 1 0 22.8 Tm 10.2 TL /F2 7.8 Tf .14902 .211765 .282353 rg (Programming) Tj /F1 7.8 Tf  T* (Python, C++, Java, JavaScript, HTML5, CSS3,) Tj T* (SQL) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 292.2 cm
-q
-BT 1 0 0 1 0 22.8 Tm 10.2 TL /F2 7.8 Tf .14902 .211765 .282353 rg (Core concepts) Tj /F1 7.8 Tf  T* (Data Structures & Algorithms \(DSA\),) Tj T* (Object-Oriented Programming, REST APIs) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 260.8 cm
-q
-BT 1 0 0 1 0 12.6 Tm 10.2 TL /F2 7.8 Tf .14902 .211765 .282353 rg (Frontend) Tj /F1 7.8 Tf  T* (React, Vite, Tailwind CSS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 219.2 cm
-q
-BT 1 0 0 1 0 22.8 Tm 10.2 TL /F2 7.8 Tf .14902 .211765 .282353 rg (Backend & AI integration) Tj /F1 7.8 Tf  T* (Node.js, Express, Gemini API, JWT) Tj T* (authentication, Socket.IO) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 177.6 cm
-q
-BT 1 0 0 1 0 22.8 Tm 10.2 TL /F2 7.8 Tf .14902 .211765 .282353 rg (Databases & tools) Tj /F1 7.8 Tf  T* (MongoDB, PostgreSQL, MySQL, MS SQL) Tj T* (Server, Git, GitHub, VS Code, Postman) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 155.6 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 10.4 Tf 12 TL (CAREER DIRECTION) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 115 cm
-q
-.14902 .211765 .282353 rg
-BT 1 0 0 1 0 22.8 Tm /F1 7.8 Tf 10.2 TL (Focused now on building full-stack applications) Tj T* (and integrating AI into products. Long-term goal:) Tj T* (AI engineer.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 93 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 10.4 Tf 12 TL (SOFT SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 52.4 cm
-q
-.14902 .211765 .282353 rg
-BT 1 0 0 1 0 22.8 Tm /F1 7.8 Tf 10.2 TL (Problem solving, teamwork, communication,) Tj T* (time management, adaptability, continuous) Tj T* (learning) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 30.4 cm
-q
-.070588 .141176 .227451 rg
-BT 1 0 0 1 0 1.6 Tm /F2 10.4 Tf 12 TL (LANGUAGES) Tj T* ET
-Q
-Q
-q
-1 0 0 1 345.3228 0 cm
-q
-BT 1 0 0 1 0 12.6 Tm 10.2 TL /F1 7.8 Tf .14902 .211765 .282353 rg (Amharic: Native) Tj  T* (English: Professional working proficiency) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.839216 .878431 .917647 RG
-.6 w
-n 337.3228 0 m 337.3228 386.4 l S
-Q
-Q
-Q
- 
-
-Q
-
-endstream
-endobj
-30 0 obj
-<<
-/Length 3613
->>
-stream
-q
-0.0 0.0 595.2756 841.8898 re
-W
-n
-1 0 0 1 0 0 cm
-BT
-/F1-0 12 Tf
-14.4 TL
-ET
-1 1 1 rg
-n
-295 260 270.2756 430 re
-f*
-0.121569 0.207843 0.337255 rg
-BT
-/F2-0 11 Tf
-13.2 TL
-ET
-BT
-1 0 0 1 300 687 Tm
-(TECHNICAL SKILLS) Tj
-T*
-ET
-0.121569 0.207843 0.337255 rg
-BT
-/F2-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 670 Tm
-(Programming) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 660 Tm
-(Python with FastAPI\054 C\053\053\054 Java\054 JavaScript\054) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 651 Tm
-(HTML5\054 CSS3\054 SQL) Tj
-T*
-ET
-0.121569 0.207843 0.337255 rg
-BT
-/F2-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 637 Tm
-(Core concepts) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 627 Tm
-(Data Structures \046 Algorithms \050DSA\051\054) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 618 Tm
-(Object\055Oriented Programming\054 REST APIs) Tj
-T*
-ET
-0.121569 0.207843 0.337255 rg
-BT
-/F2-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 604 Tm
-(Frontend) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 594 Tm
-(React\054 Vite\054 Tailwind CSS) Tj
-T*
-ET
-0.121569 0.207843 0.337255 rg
-BT
-/F2-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 580 Tm
-(Backend \046 AI integration) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 570 Tm
-(Node\056js\054 Express\054 Gemini API\054 JWT) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 561 Tm
-(authentication\054 Socket\056IO) Tj
-T*
-ET
-0.121569 0.207843 0.337255 rg
-BT
-/F2-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 547 Tm
-(AI \046 RAG) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 537 Tm
-(RAG with embedding models and) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 528 Tm
-(LLM orchestration) Tj
-T*
-ET
-0.121569 0.207843 0.337255 rg
-BT
-/F2-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 514 Tm
-(Databases \046 tools) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 504 Tm
-(PostgreSQL and SQLite\054 MongoDB\054 MySQL\054) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 495 Tm
-(MS SQL Server\054 Git\054 GitHub\054 VS Code\054 Postman) Tj
-T*
-ET
-0.121569 0.207843 0.337255 rg
-BT
-/F2-0 11 Tf
-13.2 TL
-ET
-BT
-1 0 0 1 300 438 Tm
-(CAREER DIRECTION) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 424 Tm
-(Focused now on building full\055stack applications) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 413 Tm
-(and integrating AI into products\056 Long\055term goal\072) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 402 Tm
-(AI engineer\056) Tj
-T*
-ET
-0.121569 0.207843 0.337255 rg
-BT
-/F2-0 11 Tf
-13.2 TL
-ET
-BT
-1 0 0 1 300 376 Tm
-(SOFT SKILLS) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 362 Tm
-(Problem solving\054 teamwork\054 communication\054) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 351 Tm
-(time management\054 adaptability\054 continuous) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 340 Tm
-(learning) Tj
-T*
-ET
-0.121569 0.207843 0.337255 rg
-BT
-/F2-0 11 Tf
-13.2 TL
-ET
-BT
-1 0 0 1 300 314 Tm
-(LANGUAGES) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 300 Tm
-(Amharic\072 Native) Tj
-T*
-ET
-0.133333 0.133333 0.133333 rg
-BT
-/F1-0 7.8 Tf
-9.36 TL
-ET
-BT
-1 0 0 1 300 289 Tm
-(English\072 Professional working proficiency) Tj
-T*
-ET
-Q
-
-endstream
+Gb!#]>BAfD&q9SYkbjZ/?pu!iI9sdBCpOMhMr\]FWk8aL!%j@g80\dLji=!b&I<2_N3f$(HcleQOo"Cef/FYAj$,p0+(kSG,5CQJ!/!Nn"iJb>M#%ZNB7HId]&sXV#0h2X`s'`\/CUh2FF@b7"BK.qR#^=^]'4i;Lo+B/JIHALdk"slmBmYFZ`j-h@kHCYlapEJe83;b&VuV5lF,l,AlsfH3hR)E>.+INljQ/u%;nS&+_CdD@3u?OH$^*]H=,A[khV2Lkl,4N^-hONeE#pG_B&Z5nGUMD&?a\*n\0B4<L/j>HP^nDDo!jc_UX(LIh>0;c55[KIg#`/>qgk[TQb`?*"CV!Dg2ZKJ&<ZOKFgWIh;C1P!j->,TR@$dP)p)XifLlr2+I_s9OcY7O0>r@RUo^;:/E6)4..??[)[8^>7cU9_NtQtN-B?7ZV/Ynf-e.<'+_8M),8OP:`*Ou':`^W]O7J.)(UjRrI$#2dpemhTq(e)jUM:$:;fja^4]W5k1*R#ph^IT%C&sqJ9auW2q@:Cq1;=eq'Dj%?'6^08\Pd[ECsqh]F\#5-N"-bRbPX7IfP?$IbG[fn9*e2](AT.qKJ^n<NdLWNm,iYSX9mHc4e%..=XVS*?@#Vf7n<+hIeoX)l?$d_ZbK;(efE>e($6iCasAf>9GD2D1m5n]MCc@hC+1=YOs]9I_C-OMi<OHk7BhCJn66mU7/;k!#;`U-+M9b#?I(GG_C(%U_je%Qr[pI;$n3p@)^,NQch4Be^I-`q#ljcYZZMnn8,]A0jW4IOsVA]V>Q?@<AJsA`k:KXJkrCKPT&<lr&]f?YeQMAE@d.gh@QT@XFq1\pl0\#/Y=`aHhg'K$V!E!62Rg?DeUN[W6>%L((>FOj5!K_1c\8`7$=8*)&6/fjPbL7+JEc!Z6W3uQ@-XY2??+e"Y<T@kH*%';\b"nd?M[OH&9*ikB9NS@1OpNb7"p\#?$e6+]slCN)Rq\@tp4W-rV%=jg-4FXFM.-8Sd]q"Ed0.WKb5>3_iOAA#;D/q&+[sT4sn]'*BJr;aeM'`;$QA=l;!AY;T7FD;u0la^UR:T\6lY5Imk6cg@6Iq3\@h1"`be_[IkE;Q:ngd@@upG@cIm*Uc2tSLAlNpl\T@,&]h9]rA7%pk`OO%;8LLX>hJrGT5mC72VIBAZ,sM.4_PN.n$6YbXl=c&uJBNb>9Y_C)aN0cB1o,_@cqsMietJq-3KM8rA'N8:mPj:dhRqeHGH3W`YGa?6\.HL5Xd?'r%jWos"U&**:i8QrNO9Bm&lTNkM,r<mE-4"0GcB'N7Kg>F?2V)>=+FifOn#);E5:i5Gg4.ct7*5Qis88s]ie#&9L&dR*45#Y[Di4PPIL`sX6$h@Q^KKF4,!0p/C!]-h;KVs,GG8GV5W8fVk,YLWm@QD5InI9<L\C]6L&C>Sjdf9+%'[/_.$d6_Tr,+c8Y5>ouq=*SI%E`k+h_$^Z/F^d[q"_<dK+3lU:1!pLnB##K$#,/?H>Fs7@rRC[&Slp7_Qo1pBEXOZL$jYUnlp@pH.+%Mt=REEJ+&(T$!DE(2a5`'9q'Y4F2iQEMk)q>Kk@78FaW\2I3?;<XjY!eYPhO-_BjIilXIZTUW$TX=-jOiC?2!e.@[!!q,iTL:"uct>3?:%X6dlq/GILks\DXD#?1B17I6=8DcH028TkRb?RDi-Ef^uoXIpp,e2!DEA'8CYCpe2cC(`1:li(V]E;ncD=7n$>r\!E<SE)(Dd+!AG,-9p_NGLXq'@,%p;+/Xm]ead>4&a=:&H,NP6%uj+ZW$h:XVJSM(:$mng8pWXhWs>Rml4]0?3'7tlV\$k;!>tOSlfrY=cOL/$IEEUA[i+e;.+sIoMp(:(c=&\u1\Sda%bLj;G9"26>0etSeodsb&;gMo9fX94:XDjL]YGB+b&(?9:Q9)12J?8i+HDi)B0RN\S$0#?Pu#s]!n;(J6MmY6g?p;2;^N[EBkP+-khOte3pf+a?[D\MlSIF!4M'G)\'ZEX9i1oD7"m-E*K5jrX#DY7hka"opF,0EGL?6Zf9Tl`CPTYV7;Z7KgYB@dr7ZX)%H8&>Gq([4*!aHMA"YGC\Q=n\&I!ZUGJj-H5AsO](nAj.k6NX[IBTsc;Fe\&[(IkJU018ScP<NO?MGb-?$_2&h($6OMk2p1V;\&n(RR?$#Z=j9[p?l@HnXcOPBf=A9Dc0YkeE\VSo)rFWUOd'$s.>U:Slqqlc9nUS>Z8EX]bARnP[R<L88M!i3@_;@>?)j+Y,5cUZQU&W[f"a0n^%jVS59iq%6fa[eA#&m-AqrdiJ\/#eI]HcoG4)[c.aC/c7KTm5P$)iAQ-E^QP'\Ug;8IJ@Ts_b'/'q]!DE^Z1_1ehX,'es)\q.gps`r4e`)S-en0H_lN"be8K97#X<3:9PNOOAPhsi6)?HTBI7M;$PR6?<V_A`NK)H-3bpWEfZd.S;UeA47sPoV1Tu&2ogao":;4&35#Bf%e()rsqtBm#I2s;9;>mHKC`JQPg=_u38ULiRBXJ)r1e-Xo5"h)[IOT'R'Jg_t'O)2aBGmK\RF=R3=HEJsTC13Y0/hXG52#X^l,afP]+Kh)rrLnWS"K~>endstream
 endobj
 xref
-0 31
+0 27
 0000000000 65535 f 
-0000000015 00000 n 
-0000000083 00000 n 
-0000000142 00000 n 
-0000000475 00000 n 
-0000000667 00000 n 
-0000000867 00000 n 
-0000001090 00000 n 
-0000001317 00000 n 
-0000001541 00000 n 
-0000001757 00000 n 
-0000001987 00000 n 
-0000002224 00000 n 
-0000002450 00000 n 
-0000002670 00000 n 
-0000002899 00000 n 
-0000003122 00000 n 
-0000003349 00000 n 
-0000003571 00000 n 
-0000003787 00000 n 
-0000003997 00000 n 
-0000004219 00000 n 
-0000004435 00000 n 
-0000004469 00000 n 
-0000004539 00000 n 
-0000004647 00000 n 
-0000004760 00000 n 
-0000005093 00000 n 
-0000005201 00000 n 
-0000005314 00000 n 
-0000013217 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000504 00000 n 
+0000000689 00000 n 
+0000000885 00000 n 
+0000001088 00000 n 
+0000001288 00000 n 
+0000001480 00000 n 
+0000001692 00000 n 
+0000001902 00000 n 
+0000002104 00000 n 
+0000002300 00000 n 
+0000002505 00000 n 
+0000002704 00000 n 
+0000002910 00000 n 
+0000003111 00000 n 
+0000003306 00000 n 
+0000003495 00000 n 
+0000003696 00000 n 
+0000003891 00000 n 
+0000004232 00000 n 
+0000004302 00000 n 
+0000004596 00000 n 
+0000004657 00000 n 
 trailer
 <<
-/Size 31
-/Root 1 0 R
-/Info 26 0 R
-/ID [ <1fafe3671220c5dc609e6531558c76b7> <1fafe3671220c5dc609e6531558c76b7> ]
+/ID 
+[<1fafe3671220c5dc609e6531558c76b7><1fafe3671220c5dc609e6531558c76b7>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 24 0 R
+/Root 23 0 R
+/Size 27
 >>
 startxref
-16883
+7324
 %%EOF
