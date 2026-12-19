@@ -17,203 +17,58 @@ endobj
 endobj
 4 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (mailto:mihretuamerika@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 221.7088 755.4233 316.4124 764.5433 ] /Subtype /Link /Type /Annot
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
 >>
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/amerikamihretu)
->> /Border [ 0 0 0 ] /Rect [ 42.85039 745.4233 162.3756 754.5433 ] /Subtype /Link /Type /Annot
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
 >>
 endobj
 6 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/amerika-mihretu/)
->> /Border [ 0 0 0 ] /Rect [ 168.5772 745.4233 308.7972 754.5433 ] /Subtype /Link /Type /Annot
+/Author (anonymous) /CreationDate (D:20261219062630+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261219062630+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (untitled) /Trapped /False
 >>
 endobj
 7 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://amerikamihretu.github.io/portfolio-website/)
->> /Border [ 0 0 0 ] /Rect [ 314.9988 745.4233 342.8756 754.5433 ] /Subtype /Link /Type /Annot
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
 >>
 endobj
 8 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/amerikamihretu/my_task_manager)
->> /Border [ 0 0 0 ] /Rect [ 143.8436 599.8033 167.806 609.0433 ] /Subtype /Link /Type /Annot
->>
-endobj
-9 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://my-task-manager-beige.vercel.app)
->> /Border [ 0 0 0 ] /Rect [ 174.0892 599.8033 203.1952 609.0433 ] /Subtype /Link /Type /Annot
->>
-endobj
-10 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/amerikamihretu/RestaurantManagementSystem)
->> /Border [ 0 0 0 ] /Rect [ 77.08459 553.8033 101.047 563.0433 ] /Subtype /Link /Type /Annot
->>
-endobj
-11 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://restaurant-management-system-gamma-one.vercel.app)
->> /Border [ 0 0 0 ] /Rect [ 107.3302 553.8033 136.4362 563.0433 ] /Subtype /Link /Type /Annot
->>
-endobj
-12 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/amerikamihretu/react-notes-app)
->> /Border [ 0 0 0 ] /Rect [ 285.9471 517.3033 309.9095 526.5433 ] /Subtype /Link /Type /Annot
->>
-endobj
-13 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://react-notes-app-amerika.netlify.app)
->> /Border [ 0 0 0 ] /Rect [ 316.1927 517.3033 345.2987 526.5433 ] /Subtype /Link /Type /Annot
->>
-endobj
-14 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/amerikamihretu/movie-search-react)
->> /Border [ 0 0 0 ] /Rect [ 272.2488 480.8033 296.2112 490.0433 ] /Subtype /Link /Type /Annot
->>
-endobj
-15 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://movie-search-react-amerika.netlify.app)
->> /Border [ 0 0 0 ] /Rect [ 302.4944 480.8033 331.6004 490.0433 ] /Subtype /Link /Type /Annot
->>
-endobj
-16 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/amerikamihretu/weatherdashboard-app)
->> /Border [ 0 0 0 ] /Rect [ 268.8146 444.3033 292.777 453.5433 ] /Subtype /Link /Type /Annot
->>
-endobj
-17 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://weatherdashboard-app-amerika.netlify.app)
->> /Border [ 0 0 0 ] /Rect [ 299.0602 444.3033 328.1662 453.5433 ] /Subtype /Link /Type /Annot
->>
-endobj
-18 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/amerikamihretu/todo-app)
->> /Border [ 0 0 0 ] /Rect [ 194.3248 407.8033 218.2872 417.0433 ] /Subtype /Link /Type /Annot
->>
-endobj
-19 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://todo-app-amerika.netlify.app)
->> /Border [ 0 0 0 ] /Rect [ 224.5704 407.8033 253.6764 417.0433 ] /Subtype /Link /Type /Annot
->>
-endobj
-20 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/amerikamihretu/calculator-app)
->> /Border [ 0 0 0 ] /Rect [ 289.3428 371.3033 313.3052 380.5433 ] /Subtype /Link /Type /Annot
->>
-endobj
-21 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://calculator-app-amerika.netlify.app)
->> /Border [ 0 0 0 ] /Rect [ 319.5884 371.3033 348.6944 380.5433 ] /Subtype /Link /Type /Annot
->>
-endobj
-22 0 obj
-<<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 
-  14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R ] /Contents 26 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 25 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
->>
-endobj
-23 0 obj
-<<
-/PageMode /UseNone /Pages 25 0 R /Type /Catalog
->>
-endobj
-24 0 obj
-<<
-/Author (Amerika Mihretu) /CreationDate (D:20261127183246+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261127183246+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Amerika Mihretu - Resume) /Trapped /False
->>
-endobj
-25 0 obj
-<<
-/Count 1 /Kids [ 22 0 R ] /Type /Pages
->>
-endobj
-26 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2575
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2176
 >>
 stream
-Gb!#]>BAfD&q9SYkbjZ/?pu!iI9sdBCpOMhMr\]FWk8aL!%j@g80\dLji=!b&I<2_N3f$(HcleQOo"Cef/FYAj$,p0+(kSG,5CQJ!/!Nn"iJb>M#%ZNB7HId]&sXV#0h2X`s'`\/CUh2FF@b7"BK.qR#^=^]'4i;Lo+B/JIHALdk"slmBmYFZ`j-h@kHCYlapEJe83;b&VuV5lF,l,AlsfH3hR)E>.+INljQ/u%;nS&+_CdD@3u?OH$^*]H=,A[khV2Lkl,4N^-hONeE#pG_B&Z5nGUMD&?a\*n\0B4<L/j>HP^nDDo!jc_UX(LIh>0;c55[KIg#`/>qgk[TQb`?*"CV!Dg2ZKJ&<ZOKFgWIh;C1P!j->,TR@$dP)p)XifLlr2+I_s9OcY7O0>r@RUo^;:/E6)4..??[)[8^>7cU9_NtQtN-B?7ZV/Ynf-e.<'+_8M),8OP:`*Ou':`^W]O7J.)(UjRrI$#2dpemhTq(e)jUM:$:;fja^4]W5k1*R#ph^IT%C&sqJ9auW2q@:Cq1;=eq'Dj%?'6^08\Pd[ECsqh]F\#5-N"-bRbPX7IfP?$IbG[fn9*e2](AT.qKJ^n<NdLWNm,iYSX9mHc4e%..=XVS*?@#Vf7n<+hIeoX)l?$d_ZbK;(efE>e($6iCasAf>9GD2D1m5n]MCc@hC+1=YOs]9I_C-OMi<OHk7BhCJn66mU7/;k!#;`U-+M9b#?I(GG_C(%U_je%Qr[pI;$n3p@)^,NQch4Be^I-`q#ljcYZZMnn8,]A0jW4IOsVA]V>Q?@<AJsA`k:KXJkrCKPT&<lr&]f?YeQMAE@d.gh@QT@XFq1\pl0\#/Y=`aHhg'K$V!E!62Rg?DeUN[W6>%L((>FOj5!K_1c\8`7$=8*)&6/fjPbL7+JEc!Z6W3uQ@-XY2??+e"Y<T@kH*%';\b"nd?M[OH&9*ikB9NS@1OpNb7"p\#?$e6+]slCN)Rq\@tp4W-rV%=jg-4FXFM.-8Sd]q"Ed0.WKb5>3_iOAA#;D/q&+[sT4sn]'*BJr;aeM'`;$QA=l;!AY;T7FD;u0la^UR:T\6lY5Imk6cg@6Iq3\@h1"`be_[IkE;Q:ngd@@upG@cIm*Uc2tSLAlNpl\T@,&]h9]rA7%pk`OO%;8LLX>hJrGT5mC72VIBAZ,sM.4_PN.n$6YbXl=c&uJBNb>9Y_C)aN0cB1o,_@cqsMietJq-3KM8rA'N8:mPj:dhRqeHGH3W`YGa?6\.HL5Xd?'r%jWos"U&**:i8QrNO9Bm&lTNkM,r<mE-4"0GcB'N7Kg>F?2V)>=+FifOn#);E5:i5Gg4.ct7*5Qis88s]ie#&9L&dR*45#Y[Di4PPIL`sX6$h@Q^KKF4,!0p/C!]-h;KVs,GG8GV5W8fVk,YLWm@QD5InI9<L\C]6L&C>Sjdf9+%'[/_.$d6_Tr,+c8Y5>ouq=*SI%E`k+h_$^Z/F^d[q"_<dK+3lU:1!pLnB##K$#,/?H>Fs7@rRC[&Slp7_Qo1pBEXOZL$jYUnlp@pH.+%Mt=REEJ+&(T$!DE(2a5`'9q'Y4F2iQEMk)q>Kk@78FaW\2I3?;<XjY!eYPhO-_BjIilXIZTUW$TX=-jOiC?2!e.@[!!q,iTL:"uct>3?:%X6dlq/GILks\DXD#?1B17I6=8DcH028TkRb?RDi-Ef^uoXIpp,e2!DEA'8CYCpe2cC(`1:li(V]E;ncD=7n$>r\!E<SE)(Dd+!AG,-9p_NGLXq'@,%p;+/Xm]ead>4&a=:&H,NP6%uj+ZW$h:XVJSM(:$mng8pWXhWs>Rml4]0?3'7tlV\$k;!>tOSlfrY=cOL/$IEEUA[i+e;.+sIoMp(:(c=&\u1\Sda%bLj;G9"26>0etSeodsb&;gMo9fX94:XDjL]YGB+b&(?9:Q9)12J?8i+HDi)B0RN\S$0#?Pu#s]!n;(J6MmY6g?p;2;^N[EBkP+-khOte3pf+a?[D\MlSIF!4M'G)\'ZEX9i1oD7"m-E*K5jrX#DY7hka"opF,0EGL?6Zf9Tl`CPTYV7;Z7KgYB@dr7ZX)%H8&>Gq([4*!aHMA"YGC\Q=n\&I!ZUGJj-H5AsO](nAj.k6NX[IBTsc;Fe\&[(IkJU018ScP<NO?MGb-?$_2&h($6OMk2p1V;\&n(RR?$#Z=j9[p?l@HnXcOPBf=A9Dc0YkeE\VSo)rFWUOd'$s.>U:Slqqlc9nUS>Z8EX]bARnP[R<L88M!i3@_;@>?)j+Y,5cUZQU&W[f"a0n^%jVS59iq%6fa[eA#&m-AqrdiJ\/#eI]HcoG4)[c.aC/c7KTm5P$)iAQ-E^QP'\Ug;8IJ@Ts_b'/'q]!DE^Z1_1ehX,'es)\q.gps`r4e`)S-en0H_lN"be8K97#X<3:9PNOOAPhsi6)?HTBI7M;$PR6?<V_A`NK)H-3bpWEfZd.S;UeA47sPoV1Tu&2ogao":;4&35#Bf%e()rsqtBm#I2s;9;>mHKC`JQPg=_u38ULiRBXJ)r1e-Xo5"h)[IOT'R'Jg_t'O)2aBGmK\RF=R3=HEJsTC13Y0/hXG52#X^l,afP]+Kh)rrLnWS"K~>endstream
+Gau0ED0+E#&H;*)Z(F'oJe^jJ+OVp^+D_Zs>U1]GO,#\[6.0IB-WA@`a*6tTpi+'fNA@*A=>0RBm'D&NCC<i6Z.*EN!o/Iu@:4Xt6b!9B0cUHhi.kBgl*]ld$\mbF<kANiD7:P;!ku7gnC=u'0g)Z"J_P/RI'*VgMVo27n#fJ*W!AT()f/$e[QVO_ai<YtcAZ?Cg*f7D$<-`-48*=)cWq@umq.%Dn/I&<+FLYF8IDdtAZ1#\<*L.r]Y:"eok/^q"qRKVFV&_CT:t_'nOM&TIg5qgE&*g+`nbSnSNu[G&GkDeK(,K&:VrHU/as0MBf:r,]%rCDHa/A7kg%;?1r'pnR,p%'<!d07h6B\t[6=1q)Qu.9,tTPH2rp$"9&ddF=F.&U=6!sHY%"XgkOSEZ3sduo8p1h[)nLh]F[+1FO'M"s*5?+P"NKdqcF?u^,\GY43\Or.22bf"`]d"\_Q%kk.oUNKIPr2T8%pV5nslT=JDlm?NbsErE]jq91qQ1oD39<?KNX.&_+!E""V92t#Z-?;ReY]($_=_[7Tu@KkoG_q*7:)(I^X9a/K%?@Lfjqu;^#gX5U"8RbleRY>/9)?M]XB<bar3K`X,+B"j8YmXp[Oi%3V6-niVaR-*701/Ki=A?#dN-cZY'TOdsYU,Si*dj?3]Y5u@iVj[H6+H8[\ECf*Zr0Ym]M`rOR>U'oU_E+)4-,T8@F$Yk&>)DLc8&A%U'r(9Sd7X'$!2./]Q\l2FN$Vf]H,hF580uk^T-)\`NY[e=a[K$Hlr^j3]QVoR]Kg;'hNGWD"DnnLd`/<%%cVXf6"3FSXS98bDW3A2FUgM;Z*RX>>h[>)*j'Pj#Dsb*eoX$gtm4K<$O`kpF\;7CAjbRnIM@GM97TP`q)1.5'D-;+McnSAl8VNJ-E:?P#+Vc2"X-aYZ_O/6=YMfk`W)+)9V.lI=fD3]q,]TE;/>M"QEUGq.9^c-aJXFM`U_nOuZY[VW2fE3A-'6rC7Y*WVVo>*tS`k=?$)VfuF"4N.b4]!NG<JY^Sp1oVI"?R#aY1Iu/!`g7T9(q.Jj7)?;EY28@s%3C9GSC\W%`s).!*U5RAj:G&p6u=,pUMF`p&KIEtQ'no5),J0%L]c%c'7N(T3RrW.tOI<X(\7Y^dIQn7Z+<=V/Lu;\i>7Z%sZ],3'M-ou)IO%A].jo`F++=rc4*9Hd5UeW5An^P#j(Am%[M?oGlDgn2bNN[:*gVp^e:U<7s8Yd&]unYhob:%R&BY8Erj1:0i7opcW.W##Qje1i@l4?R1U7.R/0mSrYFeptkV[^0aCEX>Uf!9hr`A.)Fbm%'0>5o/S=m%LWW&/FTqS8AXei/%C*3pZ!`X%/>O`$0ngX5.@#S'aQN(QPajkQO8;pn,VP#pLGR!^!930a`jKI8UKlmO9eXII2Ys3lgW'kkFKl_d7Ni_<9cjo\Fp`-0S5?qdU5%3f^f()a$,o<b#;_%;ehWlYU#Mroh%*J)@!Om#e?p-\q+hENX%QC\Gkal7F+U,$Wrn?#"+(A7M_c7+4/%Vu]=.N_)*dN(2jV]pb*oCI^.t;N![O=%0'"81aWDP/DflXJc>29MJC7`'WjeFZ\=)2;en6WB1Jnc[=+`1uO91V*[<@[kS(&lXnCZ[Ci,:>?ppQfg)$5EA0E!>1_/f1G@qH6Pj#a36h.m03#)</+*TfS=#nt-nVo2=L8.P+-.eh)LSm`!m)<lAr<"_WnBK4SF+">hbXQ,6Tau\WZuI_9@-Y]K6mK<3a1)#0q<_<Q:3VH294,71d1f1gOSP\rcnUPhh!\h$m*trkLo:eo,4HXa7PK>2'^SUosU25FX*WA<k!,/_iMEMN^YOM*Ys?BD3U3mSNE0A4/]&8Spp^5VmaK]l07^*IsS]D[@2D&a#^nLelIhh8&Ngjh?4G]&5I%0cVq.&l0,$DJqV@PBkJ_Fka(b`a4FYJ%Q9Rf.REbCFg(\dIS!-#XOE*_ffh>i3:Ps5C::M/*)$Urs-O@dq_ZdSFL_$mC[R+sD7\:q0qTgMKn:V3C6'Vg8S*Q]_cL2?6nD'Ulu9J7KlMFkVS+<Fmnh,XjJ#h/5;d!!'ld9[Z@E)@qs;9noAbt]2kZr6jS#9olb>#Heql@h293hgim^]SKZDJ1Qlsb:oK93u7gk?LXcg1rIfp2O&j%KM&X$LU=3^e+?Ap-)hZCK=^t$2^/FQ^~>endstream
 endobj
 xref
-0 27
+0 9
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
 0000000209 00000 n 
 0000000321 00000 n 
-0000000504 00000 n 
-0000000689 00000 n 
-0000000885 00000 n 
-0000001088 00000 n 
-0000001288 00000 n 
-0000001480 00000 n 
-0000001692 00000 n 
-0000001902 00000 n 
-0000002104 00000 n 
-0000002300 00000 n 
-0000002505 00000 n 
-0000002704 00000 n 
-0000002910 00000 n 
-0000003111 00000 n 
-0000003306 00000 n 
-0000003495 00000 n 
-0000003696 00000 n 
-0000003891 00000 n 
-0000004232 00000 n 
-0000004302 00000 n 
-0000004596 00000 n 
-0000004657 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000853 00000 n 
+0000000912 00000 n 
 trailer
 <<
 /ID 
-[<1fafe3671220c5dc609e6531558c76b7><1fafe3671220c5dc609e6531558c76b7>]
+[<1a748f8c5f3ee26b33bbb80f25192681><1a748f8c5f3ee26b33bbb80f25192681>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 24 0 R
-/Root 23 0 R
-/Size 27
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
 >>
 startxref
-7324
+3179
 %%EOF

@@ -18,7 +18,7 @@ Personal portfolio for **Amerika Mihretu**, an AI-powered full-stack developer b
 
 ## Skills highlighted
 
-Python, C++, Java, JavaScript, data structures and algorithms (DSA), React, Node.js, Express, MongoDB, REST APIs, JWT authentication, Socket.IO, Gemini API, AI integration, Git, and GitHub.
+Python with FastAPI, PostgreSQL and SQLite, C++, Java, JavaScript, data structures and algorithms (DSA), React, Node.js, Express, MongoDB, REST APIs, JWT authentication, Socket.IO, Gemini API, AI integration, RAG with embedding models and LLM orchestration, Git, and GitHub.
 
 ## Built with
 
